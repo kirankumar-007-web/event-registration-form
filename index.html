@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for TechSpark 2026, our annual college tech fest featuring hands-on workshops in Web Development, AI &amp; Machine Learning, and UI/UX Design.">
+  <title>TechSpark 2026 — Event Registration Form</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%231B4332'/%3E%3Ctext%20x='16'%20y='22'%20text-anchor='middle'%20font-family='sans-serif'%20font-size='18'%20font-weight='bold'%20fill='%23F7F4ED'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#registration-form" class="skip-link">Skip to form</a>
+
+  <div class="page-wrapper">
+    <header class="event-header">
+      <p class="event-badge">Annual College Tech Fest</p>
+      <h1>TechSpark 2026</h1>
+      <p class="event-meta">March 14–15, 2027 &middot; Main Auditorium &amp; Innovation Labs</p>
+      <p class="event-subtitle">Reserve your seat for hands-on technical workshops led by industry engineers and senior researchers.</p>
+    </header>
+
+    <main class="main-content">
+      <section class="card" aria-labelledby="form-heading">
+        <div id="form-container">
+          <div class="form-intro">
+            <h2 id="form-heading">Participant Registration</h2>
+            <p class="required-note">Fields marked <span class="required-mark" aria-hidden="true">*</span> <span class="required-word">(required)</span> are required.</p>
+          </div>
+
+          <div id="error-summary" class="error-summary" role="alert" aria-live="assertive" tabindex="-1" hidden>
+            <svg class="icon-warning" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <span id="error-summary-text"></span>
+          </div>
+
+          <form id="registration-form" novalidate>
+            <div class="form-field">
+              <label for="full-name" class="field-label">
+                Full name
+                <span class="required-mark" aria-hidden="true">*</span>
+                <span class="required-word">(required)</span>
+              </label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                class="field-input"
+                autocomplete="name"
+                maxlength="100"
+                required
+                aria-required="true"
+              >
+              <p id="full-name-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="email" class="field-label">
+                Email address
+                <span class="required-mark" aria-hidden="true">*</span>
+                <span class="required-word">(required)</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="field-input"
+                autocomplete="email"
+                maxlength="254"
+                required
+                aria-required="true"
+              >
+              <p id="email-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="phone" class="field-label">
+                Phone number
+                <span class="required-mark" aria-hidden="true">*</span>
+                <span class="required-word">(required)</span>
+              </label>
+              <p id="phone-hint" class="field-hint">10-digit Indian mobile number (spaces or dashes allowed).</p>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="field-input"
+                inputmode="numeric"
+                autocomplete="tel"
+                maxlength="16"
+                required
+                aria-required="true"
+                aria-describedby="phone-hint"
+              >
+              <p id="phone-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="year-of-study" class="field-label">
+                Year of study
+                <span class="required-mark" aria-hidden="true">*</span>
+                <span class="required-word">(required)</span>
+              </label>
+              <select
+                id="year-of-study"
+                name="yearOfStudy"
+                class="field-select"
+                required
+                aria-required="true"
+              >
+                <option value="">Select your year of study</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+              </select>
+              <p id="year-of-study-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <fieldset id="workshop-group" class="field-fieldset" role="radiogroup" aria-required="true">
+                <legend class="field-label">
+                  Workshop choice
+                  <span class="required-mark" aria-hidden="true">*</span>
+                  <span class="required-word">(required)</span>
+                </legend>
+                <div class="radio-group">
+                  <div class="radio-option">
+                    <input
+                      type="radio"
+                      id="workshop-web"
+                      name="workshop"
+                      value="Web Development"
+                      class="radio-input"
+                      required
+                    >
+                    <label for="workshop-web" class="radio-label">Web Development</label>
+                  </div>
+                  <div class="radio-option">
+                    <input
+                      type="radio"
+                      id="workshop-ai"
+                      name="workshop"
+                      value="AI & Machine Learning"
+                      class="radio-input"
+                      required
+                    >
+                    <label for="workshop-ai" class="radio-label">AI &amp; Machine Learning</label>
+                  </div>
+                  <div class="radio-option">
+                    <input
+                      type="radio"
+                      id="workshop-uiux"
+                      name="workshop"
+                      value="UI/UX Design"
+                      class="radio-input"
+                      required
+                    >
+                    <label for="workshop-uiux" class="radio-label">UI/UX Design</label>
+                  </div>
+                </div>
+              </fieldset>
+              <p id="workshop-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field form-field--checkbox">
+              <div class="checkbox-option">
+                <input
+                  type="checkbox"
+                  id="terms"
+                  name="terms"
+                  class="checkbox-input"
+                  required
+                  aria-required="true"
+                >
+                <label for="terms" class="checkbox-label">
+                  I agree to the event terms and conditions
+                  <span class="required-mark" aria-hidden="true">*</span>
+                  <span class="required-word">(required)</span>
+                </label>
+              </div>
+              <p id="terms-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Complete Registration</button>
+            </div>
+          </form>
+        </div>
+
+        <section
+          id="confirmation-card"
+          class="confirmation-card"
+          role="status"
+          aria-live="polite"
+          tabindex="-1"
+          hidden
+        >
+          <div class="confirmation-header">
+            <span class="success-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <div>
+              <p class="confirmation-kicker">Success</p>
+              <h2 class="confirmation-title">Registration complete</h2>
+            </div>
+          </div>
+          <p class="confirmation-lead">Your seat for TechSpark 2026 has been reserved. Please review your submitted details below.</p>
+
+          <dl class="summary-list">
+            <div class="summary-row">
+              <dt>Full name</dt>
+              <dd id="summary-name"></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Email address</dt>
+              <dd id="summary-email"></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Phone number</dt>
+              <dd id="summary-phone"></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Year of study</dt>
+              <dd id="summary-year"></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Workshop choice</dt>
+              <dd id="summary-workshop"></dd>
+            </div>
+          </dl>
+
+          <div class="confirmation-actions">
+            <button type="button" id="register-another-btn" class="btn-secondary">Register another person</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>TechSpark 2026 &middot; Department of Computer Science &amp; Engineering</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
